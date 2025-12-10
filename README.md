@@ -1,4 +1,4 @@
-# Minimal (Fake) API
+# MyEdSpace Codins Assignment
 
 - PHP 8.3 (FPM) + Nginx (via Docker)
 - The only library used is PHPunit
