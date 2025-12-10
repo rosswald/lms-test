@@ -1,0 +1,5 @@
+.composer/
+vendor/
+.bash_history
+.phpunit.result.cache
+.idea/
