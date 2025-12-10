@@ -76,14 +76,19 @@ class Router
 
     private function accessHandlerInputValidation(array $body, ?string $assetKey): ?string
     {
+        $errors = [];
         foreach (['date', 'student', 'course'] as $key) {
             if (!isset($body[$key])) {
-                return "Missing required field: $key";
+                $errors[] = $key;
             }
         }
 
         if (!$assetKey) {
-            return "Missing required field: course asset (one of 'homework', 'prepMaterial', 'lesson')";
+            $errors[] = "course asset ('homework'|'prepMaterial'|'lesson')";
+        }
+
+        if (count($errors) > 0) {
+            return "Missing required fields: [" . implode(", ", $errors) . "]";
         }
 
         return null;
