@@ -1,4 +1,4 @@
-# MyEdSpace Codins Assignment
+# MyEdSpace Coding Assignment
 
 - PHP 8.3 (FPM) + Nginx (via Docker)
 - The only library used is PHPunit
